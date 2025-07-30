@@ -95,6 +95,4 @@ A recompensa é ajustada com base em:
 
 ---
 
-## 📄 Licença
 
-Este projeto está em fase de desenvolvimento inicial. Os direitos e licenças serão definidos em breve.

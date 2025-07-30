@@ -46,6 +46,8 @@ Junte-se a nós como:
 
 🧑‍💻 Desenvolvedor(a)
 
+👓 Designer (UX/UX)
+
 👩‍🏫 Professor(a)
 
 🏫 Escola ou instituição
